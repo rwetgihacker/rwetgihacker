@@ -1,0 +1,4 @@
+# Netlify publishes the repository root as a plain static site.
+# _redirects and _headers in this folder are picked up automatically.
+[build]
+  publish = "."

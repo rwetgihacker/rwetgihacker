@@ -1,0 +1,11 @@
+# local tooling and internal notes
+.dev/
+.assetsignore
+
+# archived proof screenshots (never publish or commit)
+images/proofs/
+
+# archives / OS files
+*.zip
+.DS_Store
+Thumbs.db

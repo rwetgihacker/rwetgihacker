@@ -1,0 +1,10 @@
+# Local tooling and documentation must never be public.
+# 301 to home, so even a direct URL (or an old cached link) goes nowhere.
+/.dev/* / 301
+/.dev / 301
+/.assetsignore / 301
+/server.py / 301
+/README.md / 301
+/images/README.txt / 301
+/images/proofs/README.txt / 301
+/images/proofs/watermark.py / 301
